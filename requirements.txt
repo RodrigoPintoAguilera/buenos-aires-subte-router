@@ -1,0 +1,6 @@
+PyQt5>=5.15
+PyQtWebEngine>=5.15
+folium>=0.14
+pandas>=1.5
+networkx>=2.8
+openpyxl>=3.1
